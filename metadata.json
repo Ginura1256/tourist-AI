@@ -1,0 +1,6 @@
+{
+  "name": "AI Travel Agent & Personalization Engine",
+  "description": "An intelligent travel agent and personalization engine that creates highly tailored, structured travel itineraries based on destination, duration, budget, travel style, and interests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
